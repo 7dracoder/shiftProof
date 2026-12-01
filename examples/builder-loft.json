@@ -1,0 +1,16 @@
+{
+  "roster": {
+    "event": "re:Invent 2026 · Builder Loft community meetup",
+    "shift": "1:30–2:30 p.m. PT",
+    "volunteers": [
+      {"name": "Sam", "skills": ["live demo"]},
+      {"name": "Maya", "skills": ["live demo", "check-in"]},
+      {"name": "Jordan", "skills": ["check-in"]}
+    ],
+    "stations": [
+      {"name": "Live demo table", "skill": "live demo", "assigned": "Sam"},
+      {"name": "Meetup check-in", "skill": "check-in", "assigned": "Maya"}
+    ]
+  },
+  "message": "Sam: I'm stuck at the Venetian and won't make my Builder Loft shift. Maya and Jordan are still available."
+}

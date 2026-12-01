@@ -1,0 +1,15 @@
+[project]
+name = "shiftproof"
+version = "0.1.0"
+description = "Verify volunteer coverage after a last-minute cancellation."
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "networkx>=3.6,<4",
+    "strands-agents>=1.68,<2",
+]
+
+[project.optional-dependencies]
+local = ["strands-agents[ollama]>=1.68,<2"]
+
+[tool.uv]
+package = false
